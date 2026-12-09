@@ -417,3 +417,14 @@
 
 ### Changed
 - A/B variant assignment: murmur hash → FNV-1a (uniform distribution)
+
+
+## [Unreleased] — 2026-12-09
+
+### Added
+- Post-purchase extension: one-click upsell within Shopify checkout flow
+- Shopify Billing API: subscription lifecycle webhook handlers
+- Revenue attribution: upsell_source tagging on attributed order lines
+
+### Changed
+- A/B variant assignment: murmur hash → FNV-1a (uniform distribution)
