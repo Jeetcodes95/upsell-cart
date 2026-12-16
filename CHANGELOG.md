@@ -438,3 +438,13 @@
 
 ### Fixed
 - Bundle discount: prevent compound overlap with Shopify automatic discounts
+
+
+## [Unreleased] — 2026-12-16
+
+### Performance
+- Webhook dedup TTL: 24h → 6h (Redis memory −40%)
+- Recommendations: cache warming on catalog sync (70% warm-cache hit rate)
+
+### Fixed
+- Bundle discount: prevent compound overlap with Shopify automatic discounts
